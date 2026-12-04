@@ -4,7 +4,7 @@
 
 _A company website with a built-in blog, driven entirely by a headless CMS._
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://lyra.jwd-apps.com)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://lyra.fcidevel.com/)
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-black)
 ![React 19](https://img.shields.io/badge/React-19-149eca)
 ![Sanity Studio v6](https://img.shields.io/badge/Sanity_Studio-v6-f03e2f)

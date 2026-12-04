@@ -6,7 +6,7 @@ import {POSTS_Q} from '@/lib/queries/fragments/posts.groq'
 import {getHomeSlug} from '@/lib/data/utils/get-home-slug'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = (defaultBase || 'https://lyra.jwd-apps.com').replace(/\/+$/, '')
+  const base = (defaultBase || 'https://lyra.fcidevel.com').replace(/\/+$/, '')
   const homeslug = await getHomeSlug()
   const client = await getSanityClient()
 

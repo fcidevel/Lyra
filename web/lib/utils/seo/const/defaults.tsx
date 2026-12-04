@@ -16,7 +16,7 @@ export const SEO_DEFAULTS = {
 
   category: 'Technology',
   classification: 'Business Software',
-  email: 'info@lyra.jwd-apps.com',
+  email: 'office@fcidevel.com',
 
   keywords: ['Lyra'],
 }
