@@ -7,7 +7,7 @@ export const isProduction = nodeEnv === 'production'
 
 // Site
 const publicUrl = process.env.NEXT_PUBLIC_SITE_URL
-export const siteUrl = publicUrl ?? 'https://lyra.jwd-apps.com'
+export const siteUrl = publicUrl ?? 'http://localhost:3000'
 
 // Sanity (public). No fallback on purpose: the project id is deployment
 // configuration, not source code. Missing value fails fast at client creation.
